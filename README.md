@@ -12,6 +12,19 @@
 
 ---
 
+## ⭐ Featured Project
+
+### 📦 [Warehouse Receiving System](https://github.com/simgeozlemsarp/warehouse-receiving-api)
+Full stack goods receiving and stock tracking app. Approving a shipment updates stock in a single transaction.
+
+**Java · Spring Boot · PostgreSQL · React**
+
+<a href="https://github.com/simgeozlemsarp/warehouse-receiving-api">
+  <img src="https://raw.githubusercontent.com/simgeozlemsarp/warehouse-receiving-api/main/docs/panel.png" width="700" alt="Warehouse dashboard"/>
+</a>
+
+---
+
 ## 🚀 About Me
 
 - 🎓 Computer Engineering graduate — **Fenerbahçe University** (GPA: 3.44 / 4.00, **First in Class** 🏆)
@@ -23,6 +36,11 @@
 ---
 
 ## 💻 Tech Stack
+
+**Frontend**
+<p align="center">
+<img src="https://skillicons.dev/icons?i=react,js,vite&theme=dark"/>
+</p>
 
 **Backend**
 <p align="center">
@@ -82,21 +100,25 @@
 
 ---
 
-## 🌐 Connect With Me
+## 🤝 Let's Connect
 
 <p align="center">
-<a href="https://linkedin.com/in/simgeozlemsarp">
-<img src="https://img.shields.io/badge/LinkedIn-6a11cb?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:simgeozlemsarp@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-6a11cb?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+Happy to chat about <b>backend and full stack</b> development.
 </p>
 
+<p align="center">
+<a href="https://linkedin.com/in/simgeozlemsarp"><img src="https://img.shields.io/badge/LinkedIn-6a11cb?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:simgeozlemsarp@gmail.com"><img src="https://img.shields.io/badge/Gmail-6a11cb?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+</p>
 ---
 
-## 🐍 Contribution Snake
+## 🔭 Currently Building
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/simgeozlemsarp/simgeozlemsarp/output/github-contribution-grid-snake-dark.svg"/>
-</p>
+**[Warehouse Receiving System](https://github.com/simgeozlemsarp/warehouse-receiving-api)**, next steps:
+
+- [x] REST API with Spring Boot and PostgreSQL
+- [x] React dashboard
+- [ ] Damaged / missing item tracking
+- [ ] Authentication and roles
+- [ ] Unit tests
+- [ ] Docker Compose
